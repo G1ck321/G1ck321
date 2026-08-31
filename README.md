@@ -14,7 +14,6 @@ Backend-heavy Full-Stack Developer and Computer Science undergraduate at Covenan
 ### 💻 Current Deployments & Work
 - 🛠️ **Infrastructure Engineer** at Google Developers Group (GDG), Covenant University — shipping authenticated endpoints and backend services.
 - 🌐 **Trainee** at the Interledger Foundation — developing community structures focused on web monetization protocols.
-- 🧥 **Stylus (Core Architect):** Designing an AI-driven fashion recommendation engine using decoupled Flask and Next.js layers to balance API rates.
 - 📦 **Order Tracking Engine:** Building state-machine transactional patterns optimized for reliable payment state transformations.
 
 ---
