@@ -13,8 +13,8 @@ Backend-heavy Full-Stack Developer and Computer Science undergraduate at Covenan
 
 ### 💻 Current Deployments & Work
 - 🛠️ **Infrastructure Engineer** at Google Developers Group (GDG), Covenant University — shipping authenticated endpoints and backend services.
-- 🌐 **Trainee** at the Interledger Foundation — developing community structures focused on web monetization protocols.
 - 📦 **Order Tracking Engine:** Building state-machine transactional patterns optimized for reliable payment state transformations.
+- ⚡ **FastAPI-Telegram Bot Automation** Making tasks and data access easier using Telegram Bot API.
 
 ---
 
