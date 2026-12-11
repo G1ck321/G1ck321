@@ -2,6 +2,8 @@
 
 Backend-heavy Full-Stack Developer and Computer Science undergraduate at Covenant University. I specialize in building highly available backend engines, resilient data architectures, and real-time systems.
 
+My Portfolio <a href="https://gbemigaagbejimi.vercel.app/">Link</a>
+
 ---
 
 ### 🚀 Core Engineering Fields
